@@ -36,7 +36,6 @@ Could you devise a constant space solution?
 
 class Solution {
 public:
-
     void setZeroes(vector<vector<int>>& matrix) {
 
         int m = matrix.size();
